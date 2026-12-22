@@ -1,0 +1,15 @@
+<p>Frameworks:</p>
+
+<ul>
+    @for(item of items(); track item){
+        <li>{{item}}</li>
+    }
+</ul>
+
+<p>Libros:</p>
+<ul>
+    @for(libro of libros(); track libro.id){
+        <li>{{libro.titulo}}-{{libro.autor}}</li>
+    }
+</ul>
+

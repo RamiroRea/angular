@@ -1,0 +1,22 @@
+<div class="buscador-container">
+  <h2>Biblioteca</h2>
+
+  <input
+    type="text"
+    [(ngModel)]="terminoBusqueda"
+    placeholder="Buscar por título o autor..."
+    class="input-busqueda"
+  />
+
+  <ul class="lista-libros">
+    @for (libro of librosFiltrados(); track libro.id) {
+      <li>
+        <strong>{{ libro.titulo }}</strong> — {{ libro.autor }} ({{ libro.anio }})
+      </li>
+    } @empty {
+      <li class="sin-resultados">
+        No se encontraron libros para "{{ terminoBusqueda() }}".
+      </li>
+    }
+  </ul>
+</div>

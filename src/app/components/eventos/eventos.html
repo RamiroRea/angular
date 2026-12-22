@@ -1,0 +1,10 @@
+<button (click)="showMessage()">Pulsa el botón</button>
+<br>
+<br>
+<button (click)="sayHello('Rudolf')"> Saluda al reno</button>
+<br>
+<br>
+<p>Escribir texto eventos</p>
+<input (input)="updateText($event)" placeholder="Escribe los nombres de todos los renos">
+<br>
+<p>{{mensaje()}}</p>

@@ -1,0 +1,5 @@
+.buscador-container { max-width: 500px; margin: 2rem auto; font-family: sans-serif; }
+.input-busqueda { width: 100%; padding: 10px; font-size: 16px; margin-bottom: 1rem; box-sizing: border-box; }
+.lista-libros { list-style: none; padding: 0; }
+.lista-libros li { padding: 10px; border-bottom: 1px solid #ddd; }
+.sin-resultados { color: #777; font-style: italic; }
